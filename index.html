@@ -1,0 +1,1735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Elite Designer Boutique | PVT Mall Chaitanyapuri | Bridal & Designer Wear Hyderabad</title>
+<meta name="description" content="Elite Designer Boutique at PVT Mall, Shop 350, Chaitanyapuri, Hyderabad. Bridal lehengas, designer sarees, lehengas, indo-western & western wear by Vijaya. Visit us today!" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* Hyderabadi-inspired vibrant palette */
+    --cream: #fff8ee;
+    --peach: #ffe0c2;
+    --rose-light: #ffd4d4;
+    --pink-bright: #ec407a;
+    --pink-deep: #c2185b;
+    --maroon: #9c1d2c;
+    --maroon-deep: #6b0f1a;
+    --gold-deep: #c19318;
+    --gold: #d4a017;
+    --gold-bright: #f4c430;
+    --gold-light: #f7d975;
+    --emerald: #1f6e4d;
+    --emerald-bright: #2e9d6c;
+    --teal: #0f7980;
+    --orange: #f57c00;
+    --orange-bright: #ff8c2a;
+    --purple: #6a1b6a;
+    --ink: #2a1010;
+    --muted: #7a5e5e;
+    --line: rgba(156, 29, 44, 0.18);
+    --shadow: 0 20px 50px -15px rgba(156, 29, 44, 0.3);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 400;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  ::selection { background: var(--maroon); color: var(--cream); }
+  img { display: block; max-width: 100%; }
+
+  /* === Decorative SVG patterns embedded as background === */
+
+  /* Top banner with offers */
+  .top-banner {
+    background: linear-gradient(90deg, var(--pink-deep) 0%, var(--maroon) 50%, var(--orange) 100%);
+    color: var(--cream);
+    text-align: center;
+    padding: 0.7rem 1rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    overflow: hidden;
+    position: relative;
+  }
+  .top-banner-track {
+    display: inline-flex;
+    gap: 4rem;
+    animation: bannerScroll 30s linear infinite;
+    white-space: nowrap;
+  }
+  .top-banner-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .top-banner-item strong { color: var(--gold-light); font-weight: 700; }
+  .top-banner-item .divider { color: var(--gold-light); font-size: 0.7rem; }
+  @keyframes bannerScroll {
+    to { transform: translateX(-50%); }
+  }
+
+  /* Navigation */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    padding: 0.9rem 3rem;
+    display: flex; justify-content: space-between; align-items: center;
+    background: rgba(255, 248, 238, 0.97);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .logo {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: 1.45rem; color: var(--maroon);
+    text-decoration: none; display: flex; align-items: center; gap: 0.4rem;
+  }
+  .logo em {
+    font-family: 'Cormorant Garamond', serif; font-style: italic;
+    font-weight: 600; color: var(--gold-deep);
+  }
+  .logo .dot {
+    width: 8px; height: 8px;
+    background: var(--orange);
+    border-radius: 50%; margin: 0 0.2rem;
+  }
+  .nav-links { display: flex; gap: 2.2rem; list-style: none; }
+  .nav-links a {
+    text-decoration: none; color: var(--ink);
+    font-size: 0.92rem; font-weight: 500;
+    position: relative; transition: color 0.3s;
+  }
+  .nav-links a::after {
+    content: ''; position: absolute;
+    bottom: -6px; left: 50%; transform: translateX(-50%);
+    width: 0; height: 2px; background: var(--orange);
+    border-radius: 2px; transition: width 0.4s ease;
+  }
+  .nav-links a:hover { color: var(--maroon); }
+  .nav-links a:hover::after { width: 80%; }
+
+  .nav-cta {
+    padding: 0.7rem 1.4rem;
+    background: linear-gradient(135deg, var(--maroon), var(--pink-deep));
+    color: var(--cream);
+    text-decoration: none; font-size: 0.85rem; font-weight: 600;
+    border-radius: 999px; transition: all 0.3s;
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    box-shadow: 0 6px 18px -6px rgba(156, 29, 44, 0.5);
+  }
+  .nav-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px -8px rgba(156, 29, 44, 0.6);
+  }
+  .menu-toggle { display: none; background: none; border: none; cursor: pointer; color: var(--maroon); }
+
+  /* Hero — Hyderabadi vibe */
+  .hero {
+    position: relative;
+    padding: 4rem 3rem 5rem;
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 4rem; align-items: center;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 20% 30%, var(--peach) 0%, transparent 50%),
+      radial-gradient(circle at 90% 80%, var(--rose-light) 0%, transparent 60%),
+      var(--cream);
+  }
+
+  /* Decorative paisley/mandala patterns */
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(circle at 90% 10%, var(--gold-light) 0%, transparent 18%),
+      radial-gradient(circle at 5% 70%, var(--pink-bright) 0%, transparent 12%);
+    opacity: 0.25;
+    z-index: 0;
+  }
+
+  .hero-text { position: relative; z-index: 2; }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    padding: 0.5rem 1.1rem;
+    background: linear-gradient(135deg, var(--gold-bright), var(--gold-light));
+    border: 1px solid var(--gold-deep);
+    border-radius: 999px;
+    font-size: 0.78rem; font-weight: 700;
+    color: var(--maroon-deep);
+    margin-bottom: 1.5rem;
+    box-shadow: 0 6px 18px -6px rgba(212, 160, 23, 0.4);
+    opacity: 0; animation: fadeUp 0.8s 0.2s forwards;
+  }
+
+  .hero h1 {
+    font-family: 'Fraunces', serif; font-weight: 500;
+    font-size: clamp(2.5rem, 5.8vw, 4.8rem);
+    line-height: 1.05; letter-spacing: -0.01em;
+    color: var(--ink); margin-bottom: 1.5rem;
+    opacity: 0; animation: fadeUp 1s 0.4s forwards;
+  }
+  .hero h1 em {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic; font-weight: 600; color: var(--maroon);
+  }
+  .hero h1 .highlight {
+    color: var(--orange); font-style: italic;
+    font-family: 'Cormorant Garamond', serif;
+    position: relative; display: inline-block;
+  }
+  .hero h1 .highlight::after {
+    content: '';
+    position: absolute;
+    bottom: 6px; left: 0; right: 0; height: 10px;
+    background: var(--gold-light);
+    z-index: -1; border-radius: 4px;
+    opacity: 0.7;
+  }
+
+  .hero-desc {
+    max-width: 520px; font-size: 1.08rem;
+    color: var(--muted); margin-bottom: 1.8rem;
+    line-height: 1.75;
+    opacity: 0; animation: fadeUp 1s 0.6s forwards;
+  }
+
+  .hero-location-pill {
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    padding: 0.6rem 1.1rem;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-size: 0.85rem; font-weight: 500;
+    color: var(--ink);
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 12px -4px rgba(0,0,0,0.08);
+    opacity: 0; animation: fadeUp 1s 0.7s forwards;
+  }
+  .hero-location-pill svg { color: var(--maroon); }
+  .hero-location-pill strong { color: var(--maroon); font-weight: 700; }
+
+  .hero-actions {
+    display: flex; gap: 0.9rem; align-items: center; flex-wrap: wrap;
+    opacity: 0; animation: fadeUp 1s 0.8s forwards;
+  }
+
+  .btn-primary {
+    padding: 1rem 1.9rem;
+    background: linear-gradient(135deg, var(--maroon), var(--pink-deep));
+    color: var(--cream);
+    text-decoration: none; font-size: 0.92rem; font-weight: 700;
+    border-radius: 999px; transition: all 0.3s;
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    box-shadow: 0 8px 22px -8px rgba(156, 29, 44, 0.5);
+  }
+  .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 32px -10px rgba(156, 29, 44, 0.6);
+  }
+  .btn-primary svg { transition: transform 0.3s; }
+  .btn-primary:hover svg { transform: translateX(4px); }
+
+  .btn-whatsapp {
+    padding: 1rem 1.7rem; background: #25D366; color: white;
+    text-decoration: none; font-size: 0.92rem; font-weight: 700;
+    border-radius: 999px; transition: all 0.3s;
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    box-shadow: 0 8px 22px -8px rgba(37, 211, 102, 0.6);
+  }
+  .btn-whatsapp:hover {
+    background: #128c4f; transform: translateY(-3px);
+  }
+
+  .hero-stats {
+    display: flex; gap: 2.2rem;
+    margin-top: 2.5rem; padding-top: 1.8rem;
+    border-top: 1px dashed var(--line);
+    opacity: 0; animation: fadeUp 1s 1s forwards;
+  }
+  .stat-num {
+    font-family: 'Fraunces', serif; font-size: 1.9rem;
+    font-weight: 600; color: var(--maroon); line-height: 1;
+  }
+  .stat-num .plus { color: var(--orange); }
+  .stat-label {
+    font-size: 0.78rem; color: var(--muted);
+    margin-top: 0.3rem; font-weight: 500;
+  }
+
+  .hero-visual { position: relative; height: 80vh; min-height: 580px; z-index: 2; }
+  .hero-img {
+    position: absolute; overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 24px 50px -12px rgba(156, 29, 44, 0.3);
+    opacity: 0; animation: fadeIn 1.2s forwards;
+  }
+  .hero-img img {
+    width: 100%; height: 100%;
+    object-fit: cover; transition: transform 0.7s ease;
+  }
+  .hero-img:hover img { transform: scale(1.06); }
+
+  .hero-img-1 {
+    top: 0; left: 0; width: 65%; height: 75%;
+    animation-delay: 0.5s; border: 6px solid var(--cream);
+  }
+  .hero-img-2 {
+    bottom: 0; right: 0; width: 55%; height: 55%;
+    animation-delay: 0.8s; border: 6px solid var(--cream); z-index: 2;
+  }
+
+  .hero-tag {
+    position: absolute; top: 8%; right: -10px;
+    background: var(--cream);
+    padding: 0.9rem 1.1rem; border-radius: 16px;
+    box-shadow: 0 15px 35px -10px rgba(156, 29, 44, 0.3);
+    z-index: 3; display: flex; align-items: center; gap: 0.7rem;
+    opacity: 0; animation: fadeIn 1s 1.2s forwards;
+  }
+  .hero-tag-icon {
+    width: 38px; height: 38px;
+    background: linear-gradient(135deg, var(--gold-bright), var(--orange));
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    color: white; font-size: 1.1rem; font-weight: 700;
+  }
+  .hero-tag-text { font-size: 0.78rem; line-height: 1.3; }
+  .hero-tag-text strong { color: var(--maroon); display: block; font-size: 0.9rem; }
+  .hero-tag-2 {
+    bottom: 12%; left: -10px; top: auto; right: auto;
+    animation-delay: 1.4s;
+  }
+  .hero-tag-2 .hero-tag-icon {
+    background: linear-gradient(135deg, var(--emerald), var(--teal));
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+  /* === OFFERS STRIP === */
+  .offers-strip {
+    background: linear-gradient(135deg, var(--maroon-deep), var(--maroon), var(--pink-deep));
+    color: var(--cream);
+    padding: 2rem 3rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .offers-strip::before {
+    content: '';
+    position: absolute;
+    width: 600px; height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--orange) 0%, transparent 60%);
+    top: -300px; right: -200px;
+    opacity: 0.15;
+  }
+  .offer-item {
+    text-align: center;
+    position: relative; z-index: 1;
+  }
+  .offer-icon {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+    display: inline-block;
+    background: linear-gradient(135deg, var(--gold-bright), var(--orange));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+  }
+  .offer-title {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: var(--gold-light);
+    margin-bottom: 0.3rem;
+  }
+  .offer-desc {
+    font-size: 0.82rem;
+    opacity: 0.85;
+    line-height: 1.4;
+  }
+
+  /* === Section base === */
+  section { padding: 5rem 3rem; position: relative; }
+
+  .section-eyebrow {
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    padding: 0.4rem 1rem;
+    background: linear-gradient(135deg, var(--peach), var(--rose-light));
+    border-radius: 999px;
+    font-size: 0.78rem; font-weight: 700;
+    color: var(--maroon); text-transform: uppercase;
+    letter-spacing: 0.1em; margin-bottom: 1rem;
+  }
+  .section-eyebrow::before { content: '✦'; color: var(--orange); }
+
+  .section-title {
+    font-family: 'Fraunces', serif; font-weight: 500;
+    font-size: clamp(2rem, 4.2vw, 3.5rem);
+    line-height: 1.1; letter-spacing: -0.01em;
+    margin-bottom: 1rem;
+  }
+  .section-title em {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic; color: var(--maroon);
+  }
+
+  /* === About === */
+  .about {
+    background: var(--cream);
+    display: grid; grid-template-columns: 1fr 1.1fr;
+    gap: 5rem; align-items: center;
+  }
+  .about-img-wrap { position: relative; }
+  .about-img {
+    aspect-ratio: 4/5; overflow: hidden;
+    border-radius: 24px; box-shadow: var(--shadow);
+  }
+  .about-img img { width: 100%; height: 100%; object-fit: cover; }
+  .about-img-2 {
+    position: absolute; bottom: -30px; right: -30px;
+    width: 200px; height: 200px; border-radius: 50%;
+    overflow: hidden; border: 8px solid var(--cream);
+    box-shadow: var(--shadow);
+  }
+  .about-img-2 img { width: 100%; height: 100%; object-fit: cover; }
+
+  .about-content p {
+    font-size: 1.06rem; color: var(--muted);
+    line-height: 1.8; margin-bottom: 1.1rem; max-width: 540px;
+  }
+  .signature {
+    margin-top: 1.8rem; padding: 1.4rem 1.8rem;
+    background: linear-gradient(135deg, var(--peach), var(--rose-light));
+    border-radius: 16px;
+    display: flex; align-items: center; gap: 1.1rem;
+    max-width: 420px;
+    border: 1px solid var(--gold-light);
+  }
+  .signature-avatar {
+    width: 56px; height: 56px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--maroon), var(--orange));
+    display: flex; align-items: center; justify-content: center;
+    color: white; font-family: 'Fraunces', serif;
+    font-size: 1.5rem; font-weight: 600; flex-shrink: 0;
+  }
+  .signature-name {
+    font-family: 'Fraunces', serif; font-style: italic;
+    font-size: 1.5rem; color: var(--maroon); line-height: 1; font-weight: 600;
+  }
+  .signature-title {
+    font-size: 0.82rem; color: var(--muted);
+    margin-top: 0.3rem; font-weight: 500;
+  }
+
+  /* === Collections === */
+  .collections {
+    background: linear-gradient(180deg, var(--cream) 0%, var(--peach) 100%);
+  }
+  .collections-header {
+    text-align: center; max-width: 700px;
+    margin: 0 auto 3rem;
+  }
+  .collections-header p {
+    font-size: 1.05rem; color: var(--muted); margin-top: 0.6rem;
+  }
+
+  .collections-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;
+  }
+
+  .collection-card {
+    position: relative; aspect-ratio: 3/4;
+    overflow: hidden; cursor: pointer;
+    background: var(--ink); border-radius: 20px;
+    transition: transform 0.4s;
+  }
+  .collection-card:hover { transform: translateY(-8px); }
+  .collection-card img {
+    width: 100%; height: 100%; object-fit: cover;
+    transition: transform 0.7s ease;
+  }
+  .collection-card:hover img { transform: scale(1.08); }
+
+  .collection-card-content {
+    position: absolute; inset: 0;
+    padding: 1.6rem;
+    display: flex; flex-direction: column; justify-content: space-between;
+    color: var(--cream);
+    background: linear-gradient(to top, rgba(42, 16, 16, 0.92) 0%, rgba(42, 16, 16, 0.3) 50%, transparent 100%);
+  }
+
+  .collection-card-top {
+    display: flex; justify-content: space-between; align-items: flex-start;
+  }
+
+  .collection-tag {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    background: var(--gold-bright); color: var(--maroon-deep);
+    font-size: 0.7rem; font-weight: 700;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    border-radius: 999px;
+  }
+  .collection-tag.tag-orange { background: var(--orange); color: white; }
+  .collection-tag.tag-emerald { background: var(--emerald-bright); color: white; }
+  .collection-tag.tag-pink { background: var(--pink-bright); color: white; }
+  .collection-tag.tag-purple { background: var(--purple); color: white; }
+
+  .collection-discount {
+    background: var(--maroon);
+    color: white;
+    padding: 0.4rem 0.7rem;
+    border-radius: 8px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    line-height: 1.2;
+    text-align: center;
+  }
+  .collection-discount strong {
+    display: block;
+    font-family: 'Fraunces', serif;
+    font-size: 0.95rem;
+    color: var(--gold-light);
+  }
+
+  .collection-card-bottom {
+    display: flex; flex-direction: column;
+  }
+
+  .collection-name {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: 1.55rem; line-height: 1.1; margin-bottom: 0.3rem;
+  }
+  .collection-desc { font-size: 0.85rem; opacity: 0.9; margin-bottom: 0.6rem; }
+
+  .collection-price {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--gold-light);
+    margin-bottom: 0.5rem;
+  }
+  .collection-price strong {
+    color: white;
+    font-family: 'Fraunces', serif;
+    font-size: 1.05rem;
+  }
+
+  .collection-cta {
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    font-size: 0.82rem; font-weight: 700;
+    color: var(--gold-light);
+    transform: translateY(8px); opacity: 0;
+    transition: all 0.4s;
+  }
+  .collection-card:hover .collection-cta {
+    transform: translateY(0); opacity: 1;
+  }
+
+  /* === Why Us === */
+  .why-us { background: var(--cream); }
+  .why-us-header {
+    text-align: center; max-width: 650px; margin: 0 auto 3rem;
+  }
+  .why-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.3rem;
+  }
+  .why-card {
+    padding: 1.8rem 1.4rem; background: white;
+    border-radius: 18px; text-align: center;
+    transition: all 0.3s; border: 1px solid var(--line);
+  }
+  .why-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow); border-color: var(--gold);
+  }
+  .why-icon {
+    width: 60px; height: 60px;
+    margin: 0 auto 1rem; border-radius: 16px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.7rem;
+  }
+  .why-icon-1 { background: linear-gradient(135deg, var(--maroon), var(--orange)); color: white; }
+  .why-icon-2 { background: linear-gradient(135deg, var(--gold), var(--gold-bright)); color: white; }
+  .why-icon-3 { background: linear-gradient(135deg, var(--emerald), var(--teal)); color: white; }
+  .why-icon-4 { background: linear-gradient(135deg, var(--pink-bright), var(--pink-deep)); color: white; }
+
+  .why-title {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: 1.15rem; margin-bottom: 0.5rem; color: var(--ink);
+  }
+  .why-desc { font-size: 0.88rem; color: var(--muted); line-height: 1.55; }
+
+  /* === Special Offer Banner === */
+  .special-offer {
+    margin: 3rem;
+    padding: 0;
+    border-radius: 28px;
+    background: linear-gradient(135deg, var(--pink-deep) 0%, var(--maroon) 50%, var(--orange) 100%);
+    color: var(--cream);
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 24px 60px -20px rgba(156, 29, 44, 0.5);
+  }
+  .special-offer::before {
+    content: '';
+    position: absolute;
+    width: 800px; height: 800px;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--gold-bright) 0%, transparent 60%);
+    top: -400px; right: -300px;
+    opacity: 0.2;
+  }
+  .special-offer-inner {
+    position: relative; z-index: 2;
+    padding: 4rem 3rem;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+  .special-offer-tag {
+    display: inline-block;
+    padding: 0.4rem 1rem;
+    background: var(--gold-bright);
+    color: var(--maroon-deep);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border-radius: 999px;
+    margin-bottom: 1rem;
+  }
+  .special-offer-title {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.1;
+    margin-bottom: 1rem;
+  }
+  .special-offer-title em {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    color: var(--gold-light);
+  }
+  .special-offer-desc {
+    font-size: 1rem;
+    opacity: 0.9;
+    margin-bottom: 1.8rem;
+    max-width: 480px;
+    line-height: 1.7;
+  }
+  .special-offer-features {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+  }
+  .offer-feature {
+    display: flex; align-items: center; gap: 0.5rem;
+    font-size: 0.88rem;
+    font-weight: 500;
+  }
+  .offer-feature::before {
+    content: '✓';
+    width: 22px; height: 22px;
+    background: var(--gold-bright);
+    color: var(--maroon-deep);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700;
+    font-size: 0.8rem;
+  }
+  .special-offer-btn {
+    padding: 1.1rem 2.2rem;
+    background: var(--cream);
+    color: var(--maroon);
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    transition: all 0.3s;
+    box-shadow: 0 10px 25px -8px rgba(0,0,0,0.3);
+  }
+  .special-offer-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px -8px rgba(0,0,0,0.4);
+  }
+
+  .special-offer-discount {
+    text-align: center;
+    background: rgba(255, 248, 238, 0.1);
+    backdrop-filter: blur(10px);
+    border: 2px solid var(--gold-bright);
+    border-radius: 24px;
+    padding: 2.5rem 2rem;
+  }
+  .special-offer-discount-amount {
+    font-family: 'Fraunces', serif;
+    font-size: 5rem;
+    font-weight: 700;
+    color: var(--gold-light);
+    line-height: 0.95;
+    margin-bottom: 0.5rem;
+  }
+  .special-offer-discount-amount sup { font-size: 2rem; vertical-align: super; }
+  .special-offer-discount-label {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 1.25rem;
+    color: var(--cream);
+    margin-bottom: 0.3rem;
+  }
+  .special-offer-discount-sub {
+    font-size: 0.82rem;
+    opacity: 0.8;
+    letter-spacing: 0.05em;
+  }
+  .special-offer-discount-code {
+    margin-top: 1.2rem;
+    padding: 0.7rem 1.2rem;
+    background: var(--maroon-deep);
+    border-radius: 12px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    color: var(--gold-bright);
+    display: inline-block;
+  }
+
+  /* === Experience === */
+  .experience {
+    background: linear-gradient(135deg, var(--maroon-deep) 0%, var(--maroon) 100%);
+    color: var(--cream); position: relative; overflow: hidden;
+  }
+  .experience::before {
+    content: ''; position: absolute;
+    width: 600px; height: 600px; border-radius: 50%;
+    background: radial-gradient(circle, var(--orange) 0%, transparent 70%);
+    top: -300px; right: -200px; opacity: 0.15;
+  }
+  .experience .section-title { color: var(--cream); }
+  .experience .section-title em { color: var(--gold-light); }
+  .experience .section-eyebrow {
+    background: rgba(255, 248, 238, 0.15); color: var(--gold-light);
+  }
+
+  .experience-grid {
+    display: grid; grid-template-columns: 1fr 1.2fr;
+    gap: 4rem; align-items: start;
+    position: relative; z-index: 2;
+  }
+  .experience-intro p {
+    color: rgba(255, 248, 238, 0.85);
+    font-size: 1rem; margin: 1rem 0 1.5rem;
+    max-width: 420px; line-height: 1.7;
+  }
+
+  .process-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1.3rem;
+  }
+  .process-card {
+    padding: 1.8rem;
+    background: rgba(255, 248, 238, 0.08);
+    border-radius: 18px;
+    border: 1px solid rgba(255, 248, 238, 0.15);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s;
+  }
+  .process-card:hover {
+    background: rgba(255, 248, 238, 0.15);
+    transform: translateY(-4px);
+  }
+  .process-num {
+    width: 40px; height: 40px; border-radius: 12px;
+    background: var(--gold-bright); color: var(--maroon-deep);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Fraunces', serif; font-weight: 700;
+    font-size: 1rem; margin-bottom: 0.9rem;
+  }
+  .process-title {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: 1.2rem; margin-bottom: 0.4rem;
+  }
+  .process-desc {
+    font-size: 0.88rem; color: rgba(255, 248, 238, 0.7); line-height: 1.55;
+  }
+
+  /* === Testimonials === */
+  .testimonials { background: var(--cream); padding: 5rem 3rem; }
+  .testimonials-header {
+    text-align: center; max-width: 600px; margin: 0 auto 3rem;
+  }
+  .testimonials-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;
+  }
+  .testimonial-card {
+    padding: 1.8rem;
+    background: linear-gradient(135deg, var(--peach), white);
+    border-radius: 20px; border: 1px solid var(--line);
+    position: relative; transition: transform 0.3s;
+  }
+  .testimonial-card:hover { transform: translateY(-5px); }
+  .testimonial-card.alt {
+    background: linear-gradient(135deg, var(--rose-light), white);
+  }
+  .testimonial-card.alt2 {
+    background: linear-gradient(135deg, #fff5d9, white);
+  }
+  .quote-mark {
+    font-family: 'Fraunces', serif; font-size: 3.5rem;
+    color: var(--gold); line-height: 0.5; margin-bottom: 0.8rem;
+  }
+  .testimonial-text {
+    font-family: 'Cormorant Garamond', serif; font-style: italic;
+    font-size: 1.1rem; line-height: 1.55;
+    color: var(--ink); margin-bottom: 1.2rem;
+    font-weight: 500;
+  }
+  .testimonial-stars {
+    color: var(--gold-bright); font-size: 1rem;
+    margin-bottom: 0.8rem; letter-spacing: 0.2em;
+  }
+  .testimonial-author {
+    display: flex; align-items: center; gap: 0.8rem;
+    padding-top: 1rem; border-top: 1px solid var(--line);
+  }
+  .author-avatar {
+    width: 42px; height: 42px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--maroon), var(--orange));
+    color: white;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Fraunces', serif; font-weight: 600; font-size: 1rem;
+  }
+  .author-name { font-weight: 600; font-size: 0.92rem; color: var(--ink); }
+  .author-role { font-size: 0.76rem; color: var(--muted); }
+
+  /* === Visit (with map) === */
+  .visit {
+    background: linear-gradient(135deg, var(--maroon) 0%, var(--maroon-deep) 100%);
+    color: var(--cream); padding: 5rem 3rem;
+    position: relative; overflow: hidden;
+  }
+  .visit::before {
+    content: ''; position: absolute;
+    width: 500px; height: 500px; border-radius: 50%;
+    background: radial-gradient(circle, var(--gold) 0%, transparent 70%);
+    bottom: -250px; left: -150px; opacity: 0.15;
+  }
+
+  .visit-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;
+    position: relative; z-index: 2; align-items: stretch;
+  }
+  .visit-content .section-title { color: var(--cream); }
+  .visit-content .section-title em { color: var(--gold-light); }
+  .visit-content .section-eyebrow {
+    background: rgba(255, 248, 238, 0.15); color: var(--gold-light);
+  }
+  .visit-content > p {
+    font-size: 1.02rem; color: rgba(255, 248, 238, 0.85);
+    margin: 0.8rem 0 1.8rem; max-width: 480px; line-height: 1.7;
+  }
+
+  .contact-list { display: grid; gap: 1rem; }
+  .contact-row {
+    display: flex; align-items: flex-start; gap: 1rem;
+    padding: 1rem 1.1rem;
+    background: rgba(255, 248, 238, 0.08);
+    border-radius: 14px;
+    border: 1px solid rgba(255, 248, 238, 0.15);
+    transition: all 0.3s;
+  }
+  .contact-row:hover {
+    background: rgba(255, 248, 238, 0.15);
+    transform: translateX(4px);
+  }
+  .contact-icon {
+    width: 40px; height: 40px; border-radius: 12px;
+    background: var(--gold-bright); color: var(--maroon-deep);
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .contact-row-label {
+    font-size: 0.72rem; color: var(--gold-light);
+    letter-spacing: 0.1em; text-transform: uppercase;
+    font-weight: 600;
+  }
+  .contact-row-value {
+    font-family: 'Fraunces', serif; font-size: 1.05rem; color: var(--cream);
+    font-weight: 500; line-height: 1.4; margin-top: 0.15rem;
+  }
+  .contact-row-value a { color: inherit; text-decoration: none; }
+  .contact-row-value a:hover { color: var(--gold-light); }
+  .contact-row-meta {
+    font-size: 0.78rem;
+    color: rgba(255, 248, 238, 0.7);
+    margin-top: 0.3rem;
+  }
+
+  .visit-card {
+    background: var(--cream); color: var(--ink);
+    padding: 2.2rem; border-radius: 24px;
+    display: flex; flex-direction: column; gap: 1rem;
+    box-shadow: var(--shadow);
+    position: relative; overflow: hidden;
+  }
+  .visit-card::before {
+    content: ''; position: absolute;
+    width: 200px; height: 200px;
+    background: var(--peach); border-radius: 50%;
+    top: -100px; right: -100px;
+  }
+  .visit-card > * { position: relative; z-index: 1; }
+
+  .visit-card-title {
+    font-family: 'Fraunces', serif; font-size: 1.6rem;
+    font-weight: 600; line-height: 1.2;
+  }
+  .visit-card-title em {
+    font-family: 'Cormorant Garamond', serif; color: var(--maroon);
+  }
+  .visit-card-text {
+    color: var(--muted); font-size: 0.92rem; margin-bottom: 0.4rem;
+  }
+
+  .cta-btn {
+    padding: 1.05rem 1.5rem; text-decoration: none; text-align: center;
+    font-size: 0.92rem; font-weight: 700;
+    border-radius: 999px; transition: all 0.3s;
+    display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+  }
+  .cta-whatsapp { background: #25D366; color: white; }
+  .cta-whatsapp:hover {
+    background: #128c4f; transform: translateY(-3px);
+    box-shadow: 0 14px 30px -8px rgba(37, 211, 102, 0.5);
+  }
+  .cta-call { background: var(--maroon); color: var(--cream); }
+  .cta-call:hover {
+    background: var(--maroon-deep); transform: translateY(-3px);
+    box-shadow: 0 14px 30px -8px rgba(156, 29, 44, 0.5);
+  }
+  .cta-directions {
+    background: linear-gradient(135deg, var(--gold-bright), var(--orange));
+    color: var(--maroon-deep);
+    font-weight: 700;
+  }
+  .cta-directions:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px -8px rgba(244, 196, 48, 0.5);
+  }
+
+  .visit-hours {
+    margin-top: 0.6rem; padding-top: 1rem;
+    border-top: 1px dashed var(--line);
+    display: flex; justify-content: space-between; font-size: 0.85rem;
+  }
+  .visit-hours-label { color: var(--muted); font-weight: 500; }
+  .visit-hours-value { color: var(--maroon); font-weight: 700; }
+
+  /* Map placeholder using SVG */
+  .map-section {
+    background: var(--cream);
+    padding: 0 3rem 5rem;
+  }
+  .map-card {
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--line);
+    background: white;
+  }
+  .map-iframe-wrap {
+    position: relative;
+    height: 400px;
+    background: linear-gradient(135deg, #e8f5e9, #fff5d9);
+  }
+  .map-iframe-wrap iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+  .map-info {
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  .map-info-text {
+    font-family: 'Fraunces', serif;
+    font-size: 1.1rem;
+    color: var(--ink);
+    font-weight: 500;
+  }
+  .map-info-text strong { color: var(--maroon); }
+
+  /* === Footer === */
+  footer {
+    background: var(--ink); color: var(--cream);
+    padding: 4rem 3rem 2rem;
+  }
+  .footer-top {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 3rem; padding-bottom: 2.5rem;
+    border-bottom: 1px solid rgba(255, 248, 238, 0.15);
+  }
+  .footer-brand {
+    font-family: 'Fraunces', serif; font-size: 1.6rem;
+    font-weight: 600; margin-bottom: 0.6rem;
+  }
+  .footer-brand em {
+    font-family: 'Cormorant Garamond', serif; color: var(--gold-light);
+  }
+  .footer-tagline {
+    opacity: 0.7; font-size: 0.9rem; max-width: 320px; line-height: 1.6;
+  }
+  .footer-address {
+    margin-top: 1.2rem;
+    font-size: 0.88rem;
+    color: var(--gold-light);
+    line-height: 1.6;
+  }
+  .footer-socials { display: flex; gap: 0.6rem; margin-top: 1.3rem; }
+  .footer-socials a {
+    width: 38px; height: 38px; border-radius: 10px;
+    background: rgba(255, 248, 238, 0.1);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--cream); transition: all 0.3s;
+  }
+  .footer-socials a:hover {
+    background: var(--gold); color: var(--ink); transform: translateY(-3px);
+  }
+
+  .footer-col h4 {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: 1rem; margin-bottom: 1.1rem; color: var(--gold-light);
+  }
+  .footer-col ul { list-style: none; }
+  .footer-col li { margin-bottom: 0.6rem; }
+  .footer-col a {
+    color: var(--cream); text-decoration: none;
+    opacity: 0.7; font-size: 0.88rem; transition: opacity 0.3s;
+  }
+  .footer-col a:hover { opacity: 1; color: var(--gold-light); }
+
+  .footer-bottom {
+    padding-top: 1.5rem;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 0.82rem; opacity: 0.5;
+    flex-wrap: wrap; gap: 1rem;
+  }
+  .footer-bottom .heart { color: var(--orange); }
+
+  /* Float WhatsApp */
+  .float-whatsapp {
+    position: fixed; bottom: 1.6rem; right: 1.6rem;
+    background: #25D366; border-radius: 999px;
+    padding: 0.75rem 1.1rem 0.75rem 0.75rem;
+    display: flex; align-items: center; gap: 0.5rem;
+    box-shadow: 0 12px 30px -8px rgba(37, 211, 102, 0.6);
+    z-index: 99; text-decoration: none;
+    color: white; font-weight: 700; font-size: 0.88rem;
+    transition: transform 0.3s;
+    animation: floatPulse 2.8s infinite;
+  }
+  .float-whatsapp:hover { transform: scale(1.05); }
+  .float-whatsapp .wa-icon {
+    width: 26px; height: 26px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  @keyframes floatPulse {
+    0%, 100% { box-shadow: 0 12px 30px -8px rgba(37, 211, 102, 0.6), 0 0 0 0 rgba(37, 211, 102, 0.5); }
+    50% { box-shadow: 0 12px 30px -8px rgba(37, 211, 102, 0.6), 0 0 0 18px rgba(37, 211, 102, 0); }
+  }
+
+  .reveal {
+    opacity: 0; transform: translateY(40px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  @media (max-width: 968px) {
+    nav { padding: 1rem 1.2rem; }
+    .nav-links, .nav-cta { display: none; }
+    .menu-toggle { display: block; }
+
+    .hero { grid-template-columns: 1fr; padding: 3rem 1.5rem; gap: 3rem; }
+    .hero-visual { height: 60vh; min-height: 460px; }
+    .hero-stats { gap: 1.5rem; flex-wrap: wrap; }
+
+    section { padding: 4rem 1.5rem; }
+
+    .offers-strip { grid-template-columns: 1fr 1fr; padding: 1.5rem; }
+
+    .about, .visit-grid, .experience-grid, .special-offer-inner {
+      grid-template-columns: 1fr; gap: 2rem;
+    }
+    .about-img-2 { width: 130px; height: 130px; }
+
+    .collections-grid, .testimonials-grid, .why-grid {
+      grid-template-columns: 1fr 1fr; gap: 1rem;
+    }
+    .process-grid { grid-template-columns: 1fr; }
+
+    .special-offer { margin: 2rem 1.5rem; }
+    .special-offer-inner { padding: 2.5rem 2rem; }
+    .special-offer-discount-amount { font-size: 4rem; }
+
+    .map-section { padding: 0 1.5rem 4rem; }
+    .map-info { flex-direction: column; align-items: stretch; text-align: center; }
+
+    .footer-top { grid-template-columns: 1fr 1fr; gap: 2rem; }
+
+    .float-whatsapp .float-text { display: none; }
+    .float-whatsapp { padding: 0.75rem; }
+  }
+
+  @media (max-width: 540px) {
+    .collections-grid, .testimonials-grid, .why-grid { grid-template-columns: 1fr; }
+    .offers-strip { grid-template-columns: 1fr; }
+    .top-banner { font-size: 0.74rem; padding: 0.6rem 0.5rem; }
+    .hero h1 { font-size: 2.4rem; }
+    .footer-top { grid-template-columns: 1fr; }
+    .hero-tag { padding: 0.6rem 0.8rem; }
+    .hero-tag-text { font-size: 0.7rem; }
+  }
+
+  .mobile-menu {
+    position: fixed; inset: 0;
+    background: var(--cream); z-index: 99;
+    display: flex; flex-direction: column;
+    justify-content: center; align-items: center;
+    gap: 1.6rem;
+    transform: translateX(100%); transition: transform 0.4s ease;
+  }
+  .mobile-menu.open { transform: translateX(0); }
+  .mobile-menu a {
+    font-family: 'Fraunces', serif;
+    font-size: 1.5rem; color: var(--ink); text-decoration: none;
+  }
+  .mobile-menu a:hover { color: var(--maroon); }
+</style>
+</head>
+<body>
+
+<!-- Top offer banner -->
+<div class="top-banner">
+  <div class="top-banner-track">
+    <span class="top-banner-item">🪔 <strong>FLAT 20% OFF</strong> on Bridal Collection</span>
+    <span class="divider">✦</span>
+    <span class="top-banner-item">📍 PVT Mall Shop 350, Chaitanyapuri Metro</span>
+    <span class="divider">✦</span>
+    <span class="top-banner-item">📞 Call <strong>+91 99519 38181</strong></span>
+    <span class="divider">✦</span>
+    <span class="top-banner-item">✂️ Free Alterations Lifetime</span>
+    <span class="divider">✦</span>
+    <span class="top-banner-item">🪔 <strong>FLAT 20% OFF</strong> on Bridal Collection</span>
+    <span class="divider">✦</span>
+    <span class="top-banner-item">📍 PVT Mall Shop 350, Chaitanyapuri Metro</span>
+    <span class="divider">✦</span>
+    <span class="top-banner-item">📞 Call <strong>+91 99519 38181</strong></span>
+    <span class="divider">✦</span>
+    <span class="top-banner-item">✂️ Free Alterations Lifetime</span>
+  </div>
+</div>
+
+<nav>
+  <a href="#" class="logo">Elite<span class="dot"></span><em>Designer</em>&nbsp;Boutique</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#collections">Collections</a></li>
+    <li><a href="#offer">Offers</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#visit">Visit</a></li>
+  </ul>
+  <a href="https://wa.me/919951938181?text=Hi%20Vijaya%20garu%2C%20I%27d%20like%20to%20book%20an%20appointment%20at%20Elite%20Designer%20Boutique" class="nav-cta">
+    Book Appointment →
+  </a>
+  <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.mobile-menu').classList.toggle('open')">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </button>
+</nav>
+
+<div class="mobile-menu" onclick="this.classList.remove('open')">
+  <a href="#about">About</a>
+  <a href="#collections">Collections</a>
+  <a href="#offer">Offers</a>
+  <a href="#testimonials">Reviews</a>
+  <a href="#visit">Visit</a>
+  <a href="https://wa.me/919951938181" class="btn-primary">Book Appointment</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <div class="hero-badge">✦ Hyderabad's Most Loved Boutique ✦</div>
+    <h1>
+      Stitched with <em>love.</em><br/>
+      Worn with <span class="highlight">pride.</span>
+    </h1>
+    <p class="hero-desc">
+      From dazzling bridal lehengas to elegant Kanjeevarams, festive sarees, indo-western edits and chic western wear — every piece at Elite Designer Boutique is custom-tailored by Vijaya garu and her team. Beautiful designs, perfect fit, unbeatable prices.
+    </p>
+
+    <div class="hero-location-pill">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span><strong>PVT Mall, Shop No. 350</strong> · Chaitanyapuri Metro</span>
+    </div>
+
+    <div class="hero-actions">
+      <a href="#collections" class="btn-primary">
+        Shop Collections
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 6h16m0 0L12 1m5 5l-5 5"/></svg>
+      </a>
+      <a href="https://wa.me/919951938181?text=Hi%20Vijaya%20garu%2C%20I%27d%20like%20to%20visit%20Elite%20Designer%20Boutique" class="btn-whatsapp">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        WhatsApp Vijaya
+      </a>
+    </div>
+
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">500<span class="plus">+</span></div>
+        <div class="stat-label">Happy Brides</div>
+      </div>
+      <div>
+        <div class="stat-num">4.9<span class="plus">★</span></div>
+        <div class="stat-label">Google Rating</div>
+      </div>
+      <div>
+        <div class="stat-num">10<span class="plus">+</span></div>
+        <div class="stat-label">Years of Trust</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-img hero-img-1">
+      <img src="https://images.pexels.com/photos/32161000/pexels-photo-32161000.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Elegant bride in red saree" loading="eager"/>
+    </div>
+    <div class="hero-img hero-img-2">
+      <img src="https://images.pexels.com/photos/35737662/pexels-photo-35737662.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Designer saree showcase" loading="eager"/>
+    </div>
+    <div class="hero-tag">
+      <div class="hero-tag-icon">₹</div>
+      <div class="hero-tag-text">
+        <strong>Lehengas from</strong>
+        ₹15,000 onwards
+      </div>
+    </div>
+    <div class="hero-tag hero-tag-2">
+      <div class="hero-tag-icon">★</div>
+      <div class="hero-tag-text">
+        <strong>500+ Brides</strong>
+        Happy customers
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFERS STRIP -->
+<div class="offers-strip">
+  <div class="offer-item">
+    <div class="offer-icon">₹</div>
+    <div class="offer-title">Best Prices</div>
+    <div class="offer-desc">Sarees from ₹2,500<br/>Lehengas from ₹15,000</div>
+  </div>
+  <div class="offer-item">
+    <div class="offer-icon">✂</div>
+    <div class="offer-title">Free Stitching</div>
+    <div class="offer-desc">Custom tailoring<br/>included on every order</div>
+  </div>
+  <div class="offer-item">
+    <div class="offer-icon">⚡</div>
+    <div class="offer-title">Quick Delivery</div>
+    <div class="offer-desc">Bridal orders ready<br/>in just 15-20 days</div>
+  </div>
+  <div class="offer-item">
+    <div class="offer-icon">♥</div>
+    <div class="offer-title">EMI Available</div>
+    <div class="offer-desc">No-cost EMI on<br/>orders above ₹25,000</div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about reveal" id="about">
+  <div class="about-img-wrap">
+    <div class="about-img">
+      <img src="https://images.pexels.com/photos/30566440/pexels-photo-30566440.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Elegant traditional saree"/>
+    </div>
+    <div class="about-img-2">
+      <img src="https://images.pexels.com/photos/33924832/pexels-photo-33924832.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Beautiful bride"/>
+    </div>
+  </div>
+  <div class="about-content">
+    <span class="section-eyebrow">About Us</span>
+    <h2 class="section-title">A boutique built on <em>Hyderabadi tradition.</em></h2>
+    <p>
+      Welcome to Elite Designer Boutique, located right next to Chaitanyapuri Metro at PVT Mall, Shop No. 350. For over a decade, Vijaya garu has been Dilsukhnagar's go-to designer for women who want to look stunning without breaking the bank.
+    </p>
+    <p>
+      Whether you're a bride-to-be, a sister of the groom, a college student needing the perfect lehenga for sangeet, or just someone who wants a beautifully stitched saree — this is your place. Designs from across India, fabrics that feel premium, fits that flatter, and prices that surprise you.
+    </p>
+    <div class="signature">
+      <div class="signature-avatar">V</div>
+      <div>
+        <div class="signature-name">Vijaya garu</div>
+        <div class="signature-title">Founder & Master Designer</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COLLECTIONS -->
+<section class="collections reveal" id="collections">
+  <div class="collections-header">
+    <span class="section-eyebrow">Our Collections</span>
+    <h2 class="section-title">Beautiful designs at <em>unbeatable prices.</em></h2>
+    <p>From dreamy bridal lehengas to everyday elegance — explore our collections, all custom-stitched to your fit.</p>
+  </div>
+
+  <div class="collections-grid">
+    <article class="collection-card">
+      <img src="https://images.pexels.com/photos/32161000/pexels-photo-32161000.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Bridal Lehengas"/>
+      <div class="collection-card-content">
+        <div class="collection-card-top">
+          <span class="collection-tag">★ Bestseller</span>
+          <div class="collection-discount"><strong>20% OFF</strong>This Season</div>
+        </div>
+        <div class="collection-card-bottom">
+          <h3 class="collection-name">Bridal Lehengas</h3>
+          <p class="collection-desc">Heavy zardozi, dabka, hand-embroidered.</p>
+          <div class="collection-price">From <strong>₹15,000</strong></div>
+          <span class="collection-cta">View Collection →</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="collection-card">
+      <img src="https://images.pexels.com/photos/35737662/pexels-photo-35737662.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Designer Sarees"/>
+      <div class="collection-card-content">
+        <div class="collection-card-top">
+          <span class="collection-tag tag-orange">New Arrivals</span>
+          <div class="collection-discount"><strong>15% OFF</strong>Festive</div>
+        </div>
+        <div class="collection-card-bottom">
+          <h3 class="collection-name">Designer Sarees</h3>
+          <p class="collection-desc">Kanjeevaram, organza, banarasi silks.</p>
+          <div class="collection-price">From <strong>₹2,500</strong></div>
+          <span class="collection-cta">View Collection →</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="collection-card">
+      <img src="https://images.pexels.com/photos/33924832/pexels-photo-33924832.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Half Sarees"/>
+      <div class="collection-card-content">
+        <div class="collection-card-top">
+          <span class="collection-tag tag-pink">Trending</span>
+          <div class="collection-discount"><strong>10% OFF</strong>First Buy</div>
+        </div>
+        <div class="collection-card-bottom">
+          <h3 class="collection-name">Half Sarees</h3>
+          <p class="collection-desc">Pattu langa voni for every Telugu girl.</p>
+          <div class="collection-price">From <strong>₹6,500</strong></div>
+          <span class="collection-cta">View Collection →</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="collection-card">
+      <img src="https://images.pexels.com/photos/33556315/pexels-photo-33556315.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Indo-Western"/>
+      <div class="collection-card-content">
+        <div class="collection-card-top">
+          <span class="collection-tag tag-emerald">Trending</span>
+        </div>
+        <div class="collection-card-bottom">
+          <h3 class="collection-name">Indo-Western</h3>
+          <p class="collection-desc">Crop tops, dhoti pants, fusion gowns.</p>
+          <div class="collection-price">From <strong>₹3,500</strong></div>
+          <span class="collection-cta">View Collection →</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="collection-card">
+      <img src="https://images.pexels.com/photos/36251510/pexels-photo-36251510.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Anarkali Suits"/>
+      <div class="collection-card-content">
+        <div class="collection-card-top">
+          <span class="collection-tag tag-purple">Classic</span>
+        </div>
+        <div class="collection-card-bottom">
+          <h3 class="collection-name">Anarkali Suits</h3>
+          <p class="collection-desc">Floor-length, festive, party wear.</p>
+          <div class="collection-price">From <strong>₹4,500</strong></div>
+          <span class="collection-cta">View Collection →</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="collection-card">
+      <img src="https://images.pexels.com/photos/30566440/pexels-photo-30566440.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Bespoke Tailoring"/>
+      <div class="collection-card-content">
+        <div class="collection-card-top">
+          <span class="collection-tag tag-orange">Made For You</span>
+        </div>
+        <div class="collection-card-bottom">
+          <h3 class="collection-name">Custom Stitching</h3>
+          <p class="collection-desc">Bring your design — we'll make it.</p>
+          <div class="collection-price">From <strong>₹1,500</strong></div>
+          <span class="collection-cta">View Collection →</span>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-us reveal">
+  <div class="why-us-header">
+    <span class="section-eyebrow">Why Choose Us</span>
+    <h2 class="section-title">Why Hyderabad <em>trusts us.</em></h2>
+  </div>
+
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon why-icon-1">✂</div>
+      <h3 class="why-title">Perfect Fit Promise</h3>
+      <p class="why-desc">Custom-stitched to your exact measurements with up to 3 free trial fittings.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon why-icon-2">₹</div>
+      <h3 class="why-title">Best Prices in Town</h3>
+      <p class="why-desc">Direct from designers — no middleman markups. Save 30-40% vs boutique chains.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon why-icon-3">🚇</div>
+      <h3 class="why-title">Easy Metro Access</h3>
+      <p class="why-desc">Right next to Chaitanyapuri Metro, 2-min walk. No parking hassle.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon why-icon-4">♥</div>
+      <h3 class="why-title">Lifetime Alterations</h3>
+      <p class="why-desc">Free alterations on every garment, even years after you bought it.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SPECIAL OFFER BANNER -->
+<div class="special-offer reveal" id="offer">
+  <div class="special-offer-inner">
+    <div>
+      <span class="special-offer-tag">🪔 Limited Time Offer</span>
+      <h2 class="special-offer-title">Festive <em>Bonanza</em><br/>is here!</h2>
+      <p class="special-offer-desc">
+        Get up to 30% off on bridal collections, free blouse stitching with every saree, and complimentary fall-pico work. Valid till end of the season — book your visit today!
+      </p>
+      <div class="special-offer-features">
+        <span class="offer-feature">Free blouse stitching</span>
+        <span class="offer-feature">Fall-pico included</span>
+        <span class="offer-feature">No-cost EMI</span>
+      </div>
+      <a href="https://wa.me/919951938181?text=Hi%20Vijaya%20garu%2C%20I%27d%20like%20to%20avail%20the%20festive%20offer.%20Code%3A%20ELITE30" class="special-offer-btn">
+        Claim Offer on WhatsApp
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 6h16m0 0L12 1m5 5l-5 5"/></svg>
+      </a>
+    </div>
+    <div class="special-offer-discount">
+      <div class="special-offer-discount-amount">30<sup>%</sup></div>
+      <div class="special-offer-discount-label">OFF on Bridal</div>
+      <div class="special-offer-discount-sub">+ Free blouse + Free pico</div>
+      <div class="special-offer-discount-code">USE CODE: ELITE30</div>
+    </div>
+  </div>
+</div>
+
+<!-- EXPERIENCE -->
+<section class="experience reveal">
+  <div class="experience-grid">
+    <div class="experience-intro">
+      <span class="section-eyebrow">How It Works</span>
+      <h2 class="section-title">Your visit, made <em>simple.</em></h2>
+      <p>
+        Walk in to PVT Mall Shop 350, or just WhatsApp us first. Vijaya garu and the team will guide you through everything — fabric, design, color, fit. You'll walk out with something you absolutely love.
+      </p>
+      <a href="https://wa.me/919951938181?text=Hi%20Vijaya%20garu%2C%20I%27d%20like%20to%20visit%20your%20boutique" class="btn-whatsapp" style="margin-top: 0.5rem;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Plan My Visit
+      </a>
+    </div>
+
+    <div class="process-grid">
+      <div class="process-card">
+        <div class="process-num">01</div>
+        <h4 class="process-title">Visit / WhatsApp</h4>
+        <p class="process-desc">Drop in to PVT Mall or chat on WhatsApp to share what you have in mind.</p>
+      </div>
+      <div class="process-card">
+        <div class="process-num">02</div>
+        <h4 class="process-title">Pick Design</h4>
+        <p class="process-desc">Browse fabrics, see samples, finalize your design with Vijaya garu.</p>
+      </div>
+      <div class="process-card">
+        <div class="process-num">03</div>
+        <h4 class="process-title">Stitching</h4>
+        <p class="process-desc">Hand-embroidery and tailoring done in-house. 15-20 days for bridal.</p>
+      </div>
+      <div class="process-card">
+        <div class="process-num">04</div>
+        <h4 class="process-title">Final Trial</h4>
+        <p class="process-desc">Up to 3 free trials. Take it home only when it's perfect.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials reveal" id="testimonials">
+  <div class="testimonials-header">
+    <span class="section-eyebrow">★ ★ ★ ★ ★</span>
+    <h2 class="section-title">Hyderabad's <em>happiest customers.</em></h2>
+  </div>
+
+  <div class="testimonials-grid">
+    <div class="testimonial-card">
+      <div class="quote-mark">"</div>
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">My wedding lehenga from Vijaya aunty was unbelievable. Even my Mumbai friends were asking where I got it stitched! Best decision ever. Highly recommended!</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">A</div>
+        <div>
+          <div class="author-name">Anusha Reddy</div>
+          <div class="author-role">Bride · LB Nagar</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card alt">
+      <div class="quote-mark">"</div>
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">I bought 4 sarees for my brother's wedding functions. Beautiful designs, perfect fitting blouses, and delivered on time. Half the price compared to other boutiques!</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">P</div>
+        <div>
+          <div class="author-name">Pravallika M.</div>
+          <div class="author-role">Repeat Customer · Dilsukhnagar</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card alt2">
+      <div class="quote-mark">"</div>
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">Vijaya garu designed my daughter's half saree for her function. She suggested colors I would never have picked, and it turned out gorgeous. So patient, so talented!</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">L</div>
+        <div>
+          <div class="author-name">Lakshmi Devi</div>
+          <div class="author-role">Mother of the Bride · Kothapet</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="visit" id="visit">
+  <div class="visit-grid">
+    <div class="visit-content">
+      <span class="section-eyebrow">Visit Us Today</span>
+      <h2 class="section-title">Right next to <em>Chaitanyapuri Metro.</em></h2>
+      <p>Just step out of Chaitanyapuri Metro Station and walk into PVT Mall. We're at Shop No. 350 — easy to find, easy to reach. Drop in anytime, or message us first to skip the wait.</p>
+
+      <div class="contact-list">
+        <div class="contact-row">
+          <div class="contact-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="contact-row-label">Shop Address</div>
+            <div class="contact-row-value">PVT Mall, Shop No. 350</div>
+            <div class="contact-row-meta">Opp. Shalini Theatre, Dilsukhnagar Main Rd, Kothapet, Hyderabad — 500060</div>
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <div class="contact-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/><path d="M4 12h16"/></svg>
+          </div>
+          <div>
+            <div class="contact-row-label">Nearest Metro</div>
+            <div class="contact-row-value">Chaitanyapuri Metro · Red Line</div>
+            <div class="contact-row-meta">2-minute walk from station exit</div>
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <div class="contact-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <div class="contact-row-label">Call / WhatsApp Vijaya</div>
+            <div class="contact-row-value"><a href="tel:+919951938181">+91 99519 38181</a></div>
+            <div class="contact-row-meta">Reply within 5 minutes during open hours</div>
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <div class="contact-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <div class="contact-row-label">Open Hours</div>
+            <div class="contact-row-value">Mon — Sat · 10:30 AM – 8:30 PM</div>
+            <div class="contact-row-meta">Sunday: By appointment only</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="visit-card">
+      <div>
+        <h3 class="visit-card-title">Talk to Vijaya garu <em>now.</em></h3>
+        <p class="visit-card-text" style="margin-top: 0.5rem;">For appointments, custom orders, prices, or anything else — message us and we'll reply within minutes.</p>
+      </div>
+
+      <a href="https://wa.me/919951938181?text=Hi%20Vijaya%20garu%2C%20I%27d%20like%20to%20visit%20Elite%20Designer%20Boutique%20at%20PVT%20Mall" class="cta-btn cta-whatsapp">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Chat on WhatsApp
+      </a>
+      <a href="tel:+919951938181" class="cta-btn cta-call">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call +91 99519 38181
+      </a>
+      <a href="https://maps.google.com/?q=PVT+Mall+Chaitanyapuri+Metro+Hyderabad" target="_blank" rel="noopener" class="cta-btn cta-directions">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Get Directions
+      </a>
+
+      <div class="visit-hours">
+        <span class="visit-hours-label">⏱ Avg. WhatsApp reply</span>
+        <span class="visit-hours-value">Within 5 minutes</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="map-section">
+  <div class="map-card">
+    <div class="map-iframe-wrap">
+      <iframe
+        src="https://www.google.com/maps?q=PVT+Mall+Chaitanyapuri+Metro+Hyderabad&output=embed"
+        loading="lazy"
+        allowfullscreen
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Elite Designer Boutique Location">
+      </iframe>
+    </div>
+    <div class="map-info">
+      <div class="map-info-text">📍 <strong>PVT Mall, Shop No. 350</strong> · Chaitanyapuri Metro, Hyderabad</div>
+      <a href="https://maps.google.com/?q=PVT+Mall+Chaitanyapuri+Metro+Hyderabad" target="_blank" rel="noopener" class="cta-btn cta-directions" style="padding: 0.8rem 1.4rem;">
+        Open in Google Maps →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand">Elite <em>Designer</em> Boutique</div>
+      <p class="footer-tagline">Hyderabad's loved boutique for bridal, festive, and everyday wear — by Vijaya garu.</p>
+      <div class="footer-address">
+        📍 PVT Mall, Shop No. 350<br/>
+        Chaitanyapuri Metro Station<br/>
+        Dilsukhnagar, Hyderabad — 500060<br/>
+        📞 +91 99519 38181
+      </div>
+      <div class="footer-socials">
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="https://wa.me/919951938181" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#offer">Offers</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Collections</h4>
+      <ul>
+        <li><a href="#collections">Bridal Lehengas</a></li>
+        <li><a href="#collections">Designer Sarees</a></li>
+        <li><a href="#collections">Half Sarees</a></li>
+        <li><a href="#collections">Custom Stitching</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="https://wa.me/919951938181">WhatsApp Vijaya</a></li>
+        <li><a href="tel:+919951938181">+91 99519 38181</a></li>
+        <li><a href="https://maps.google.com/?q=PVT+Mall+Chaitanyapuri+Metro+Hyderabad" target="_blank">Get Directions</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2026 Elite Designer Boutique · Chaitanyapuri, Hyderabad</div>
+    <div>Made with <span class="heart">♥</span> in Hyderabad.</div>
+  </div>
+</footer>
+
+<a href="https://wa.me/919951938181?text=Hi%20Vijaya%20garu%2C%20I%27d%20like%20to%20enquire%20about%20Elite%20Designer%20Boutique" class="float-whatsapp" aria-label="Chat on WhatsApp">
+  <span class="wa-icon">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  </span>
+  <span class="float-text">Chat with Vijaya</span>
+</a>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
